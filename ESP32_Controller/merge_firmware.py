@@ -19,6 +19,17 @@ def merge_and_release(source, target, env):
     release_dir = os.path.join(project_dir, "release_binary")
     os.makedirs(release_dir, exist_ok=True)
 
+    # Remove any previous release binaries so only the latest build lives here
+    removed = []
+    for fname in os.listdir(release_dir):
+        if fname.lower().endswith(".bin"):
+            fpath = os.path.join(release_dir, fname)
+            try:
+                os.remove(fpath)
+                removed.append(fname)
+            except OSError as e:
+                print(f"  Warning: could not remove {fname}: {e}")
+
     # Date stamp for filenames
     date_str = datetime.now().strftime("%Y-%m-%d_%H%M")
 
