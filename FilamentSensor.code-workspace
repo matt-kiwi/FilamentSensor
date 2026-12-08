@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "ESP32_Controller",
+			"path": "ESP32_Controller"
+		}
+	],
+	"settings": {
+		"platformio-ide.useBuiltinPython": false,
+		"platformio-ide.useDevelopmentPIOCore": true,
+		"files.associations": {
+			"*.ino": "cpp",
+			"*.pde": "cpp"
+		},
+		"terminal.integrated.defaultProfile.osx": "zsh",
+		"terminal.integrated.profiles.osx": {
+			"zsh": {
+				"path": "/bin/zsh",
+				"icon": "terminal"
+			}
+		}
+	}
+}

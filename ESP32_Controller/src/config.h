@@ -1,7 +1,8 @@
 #pragma once
 
 #define PIN_SENSOR_1     20
-#define PIN_SENSOR_2     21
+// #define PIN_SENSOR_2     21 // Changed as GPIO pin damaged
+#define PIN_SENSOR_2     9
 #define PIN_SENSOR_3     10
 #define PIN_SENSOR_4     5
 
